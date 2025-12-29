@@ -1,0 +1,33 @@
+<section class="verification-wrapper">
+
+  @if (verified) {
+
+    <h1>🎉 Email verified successfully</h1>
+    <p>
+      Your email address has been successfully verified and your account is now active.
+      You can now access all available features.
+    </p>
+    <p class="hint">
+      You may close this page or proceed to the login page.
+    </p>
+    <a routerLink="/auth-jwt" class="btn success">
+      Go to Login
+    </a>
+
+  } @else {
+
+    <h1>❌ Email verification failed</h1>
+    <p>
+      We were unable to verify your email address.
+      This may happen if the verification link has expired or has already been used.
+    </p>
+    <p class="hint">
+      If the problem persists, please request a new verification email by registering again.
+    </p>
+    <a routerLink="/auth-jwt" class="btn error">
+      Go to Register
+    </a>
+
+  }
+
+</section>

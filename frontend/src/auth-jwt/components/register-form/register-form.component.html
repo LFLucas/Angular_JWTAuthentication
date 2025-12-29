@@ -1,0 +1,31 @@
+<div class="styled-wrapper" [class.success]="successStatus" [class.error]="errorStatus">
+    <h2 class="styled-title">Register</h2>
+    <form class="styled-form" [formGroup]="registerForm" (ngSubmit)="register()">
+        <div class="styled-input_container">
+            <input type="email" id="register-email" name="register-email" placeholder=" " formControlName="email" required>
+            <label for="register-email">Email</label>
+        </div>
+        <div class="styled-input_container">
+            <input type="password" id="register-password" name="register-password" placeholder=" " formControlName="password" required>
+            <label for="register-password">Password</label>
+        </div>
+        <div class="styled-input_container">
+            <input type="password" id="confirm-password" name="confirm-password" placeholder=" " formControlName="confirmPassword" required>
+            <label for="confirm-password">Confirm Password</label>
+        </div>
+        <div class="styled-input_container">
+            <input type="submit" value="Register"  [disabled]="registerForm.invalid">
+        </div>
+    </form>
+</div>
+
+<div class="styled-wrapper">
+    <h2 class="styled-title">Register</h2>
+    <p class="styled-info">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores at, in a dolorum fugit quod. 
+        Iste sapiente dolorem, delectus alias, magni illum soluta error tempore quia officia sed. Et, sint?
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod maiores provident harum, ipsum quibusdam 
+        optio saepe eaque deserunt. Vitae deserunt saepe consequatur quas accusantium accusamus provident assumenda 
+        quisquam ullam ea.
+    </p>
+</div>

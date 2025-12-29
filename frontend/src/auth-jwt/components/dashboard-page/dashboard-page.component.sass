@@ -1,0 +1,53 @@
+.appbar
+    position: fixed
+    top: 0
+    left: 0
+    right: 0
+    height: 56px
+    background: linear-gradient(180deg, #020617, #020617ee)
+    display: flex
+    align-items: center
+    justify-content: space-between
+    padding: 0 20px
+    z-index: 100
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .4)
+
+p
+    margin: 0
+    font-size: 16px
+    font-weight: 500
+    color: #e5e7eb
+    letter-spacing: .4px
+    user-select: none
+
+button
+    background: transparent
+    border: 1px solid #334155
+    color: #cbd5f5
+    padding: 6px 14px
+    border-radius: 6px
+    cursor: pointer
+    font-size: 14px
+    transition: background .2s ease, color .2s ease, border-color .2s ease
+
+    &:hover
+        background: #1e293b
+        color: #fff
+        border-color: #475569
+
+    &:active
+        transform: scale(.96)
+
+main
+    margin-top: 56px
+    padding: 32px
+    min-height: calc(100vh - 56px)
+    display: flex
+    align-items: flex-start
+    justify-content: flex-start
+
+h2
+    margin: 0
+    font-size: 24px
+    font-weight: 600
+    letter-spacing: .4px
